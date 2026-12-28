@@ -5,7 +5,7 @@ branding:
   color: 'red'
 inputs:
   ageGroup:
-    description: 'Age group of the build. This can be TEENS_AND_ADULTS, MIXED_AGES, or CHILDREN. (If not specified, the upload will go into “draft” status, rather than failing). For more information, see Age Group Self-Certification and Youth Requirements.'
+    description: 'Age group of the build. This can be TEENS_AND_ADULTS, MIXED_AGES, or CHILDREN. For more information, see Age Group Self-Certification and Youth Requirements.'
     required: true
   appId:
     description: 'Specifies the ID of your app. Obtained from the API tab of your app in the Oculus Dashboard.'
@@ -62,9 +62,9 @@ inputs:
   force:
     description: 'Forces the upload, even if there are validation errors. Defaults to false.'
     required: false
-runs:
-  using: 'node24'
-  main: 'dist/index.js'
 outputs:
   build_id:
     description: 'The ID of the build that was uploaded.'
+runs:
+  using: 'node24'
+  main: 'dist/index.js'
